@@ -1,0 +1,251 @@
+* {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+#home {
+    width: 100%;
+    height: 100vh;
+    background-image: url(./Media/2020464_1dca.webp);
+    background-repeat: none;
+    background-size: cover;
+    background-position: center;
+}
+#header {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 25px;
+}
+#header h1 {
+    color: white;
+    font-size: 40px;
+    font-weight: 900;
+    margin-left: 30px;
+
+}
+#header ul {
+    list-style: none;
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+
+}
+#header ul li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 20px;
+    margin-right: 30px;
+    /* border: 1px solid;  */
+    border-radius: 10%;
+    padding: 7px;
+}
+#header ul li a:hover {
+    background-color: rgb(182, 69, 24);
+
+}
+.hero h2 {
+    background-color: rgb(182, 69, 24);
+    width: 300px;
+}
+.hero {
+    margin-top: 10%;
+    margin-left: 20%;
+}
+.hero h1 {
+    font-size: 80px;
+    color: white;
+}
+#about {
+    /* border: 1px solid; */
+    padding: 50px;
+}
+.heading {
+    /* border: 1px solid; */
+    text-align: center;
+    padding: 0px 0px 50px 0px;
+}
+.heading h1 {
+    font-size: 40px;
+    color: rgb(182, 69, 24);
+}
+#about-container {
+    /* border: 1px solid; */
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+#about-left {
+    /* border: 1px solid; */
+    width: 50%;
+    /* height: 100vh; */
+}
+#about-left p {
+    font-size: 25px;
+    padding: 40px;
+    /* text-align: justify; */
+}
+#about-right {
+    /* border: 1px solid; */
+    width: 50%;
+    /* height: 100vh; */
+}
+#infoboxes {
+    /* border: 1px solid; */
+    padding: 40px;
+}
+.infobox {
+    margin-bottom: 40px;
+    margin-left: 30%;
+}
+.infobox span {
+    margin-left: 20px;
+    font-weight: 700;
+}
+#resume {
+    /* border: 1px solid; */
+    padding: 50px;
+}
+#resume-container {
+    /* border: 1px solid; */
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+#resume-left {
+    /* border: 1px solid; */
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 100vh; */
+}
+#resume-left img {
+    width: 600px;
+    height: 400px;
+}
+#resume-right {
+    /* border: 1px solid; */
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 100vh; */
+}
+#resume-right a {
+    background-color: rgb(182, 69, 24);
+    color: rgb(255, 255, 255);
+    padding: 20px 30px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 800;
+}
+#skills {
+    /* border: 1px solid; */
+    margin: 3% 8% 0 8%;
+}
+.divimage {
+    /* border: 1px solid;  */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.divimage img {
+    width: 600px;
+    height: 400px;
+}
+.skillcontainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 100px;
+}
+.barcontainer {
+    margin-top: 20px;
+}
+.progressbar {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    padding: 20px;
+}
+.bar {
+    width: 100%;
+    height: 0.5rem;
+    background-color: black;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 0px;
+}
+.htmlbar {
+    background-color: rgb(182, 69, 24);
+    width: 95%;
+}
+.cssbar {
+    background-color: rgb(182, 69, 24);
+    width: 85%;
+}
+.jsbar {
+    background-color: rgb(182, 69, 24);
+    width: 90%;
+}
+.reactbar {
+    background-color: rgb(182, 69, 24);
+    width: 80%;
+}
+#contact {
+    margin: 3% 8% 0% 8%;
+    padding-bottom: 20px;
+}
+.icons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+}
+.icon,
+.up-arrow {
+    width: 50px;
+    height: 50px;
+    margin: 0px 20px;
+    /* border: 1px solid red;  */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: orange; */
+}
+.icon i {
+    color: black;
+}
+.icon:hover {
+    background-image: linear-gradient(to top right, rgb(239, 205, 143), orange);
+    animation: shake 2s;
+}
+@keyframes shake {
+    10% {
+        transform: rotate(15deg);
+    }
+
+    20% {
+        transform: rotate(-15deg);
+    }
+
+    30% {
+        transform: rotate(15deg);
+    }
+
+    40% {
+        transform: rotate(-15deg);
+    }
+}
+footer {
+    background-color: rgb(182, 69, 24);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 15px;
+}
+html {
+    scroll-behavior: smooth;
+}
